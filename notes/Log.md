@@ -4,6 +4,7 @@ Newest first. ✅ done · 🔹 decision · ⚠️ decision that needs your OK
 Write your comments on the 💬 line under any decision; Claude reads them before each task.
 
 ## 2026-11-08
+- ✅ Attached the Lead conversion to the ChatGPT campaign (still a draft, ad goes to www.miraclemanplumbing.net)
 - ✅ Switched the site's own address to www.miraclemanplumbing.net (Google canonical tags, share links, business info on the city pages)
 - ✅ Tested ChatGPT tracking on the live site: a test phone tap showed up as lead_created in Ads Manager
 - 🔹 Found the site's links to itself point at miraclemanplumbing.com, a parked domain; the real site is www.miraclemanplumbing.net
