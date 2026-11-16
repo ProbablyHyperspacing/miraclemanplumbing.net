@@ -2,12 +2,13 @@
 
 ## Next
 - You: if you own miraclemanplumbing.com, point it at Vercel so it redirects to the .net site
-- You: finish and launch the ChatGPT campaign (the campaign step shows a red warning icon to check first)
+- You: delete or finish the old ChatGPT draft "Miracle Man Plumbing campaign" (the live one is "miracle"; the draft is set to all of the US)
 - You: point the Facebook ads at www.miraclemanplumbing.net/fb (not .com, that's a parked page)
 - You: check the pixel with Meta Pixel Helper and the Test events tab in Events Manager
 - You: after the push, make one test booking, check a Lead shows in Meta Test events and ChatGPT Event Stream, then cancel the job
 
 ## Needs your OK
+- Add UTM tags to the ChatGPT ads so Google Analytics shows those visits as their own source?
 - Give ChatGPT ads their own landing page and tracking number, like /fb?
 - Remove the old pixel (1789514218903451)?
 - Keep the tracking number on other pages after someone lands on /fb?

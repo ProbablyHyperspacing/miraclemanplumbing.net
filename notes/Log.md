@@ -3,6 +3,11 @@
 Newest first. ✅ done · 🔹 decision · ⚠️ decision that needs your OK
 Write your comments on the 💬 line under any decision; Claude reads them before each task.
 
+## 2026-11-16
+- ✅ Checked tracking on the live ChatGPT campaign "miracle" (looked only, changed nothing): it counts the Lead conversion, all 4 ads land on the .net home page where the pixel is live, and ChatGPT's click ID survives the landing
+- 🔹 Ads Manager's "no recent conversion events" warning just means no leads in the last day (7 clicks so far); not a setup problem
+  - 💬 
+
 ## 2026-11-08
 - ✅ Attached the Lead conversion to the ChatGPT campaign (still a draft, ad goes to www.miraclemanplumbing.net)
 - ✅ Switched the site's own address to www.miraclemanplumbing.net (Google canonical tags, share links, business info on the city pages)
