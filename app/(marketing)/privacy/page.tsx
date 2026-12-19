@@ -155,9 +155,9 @@ export default function PrivacyPolicyPage() {
             <H2>Facebook, Instagram, and Google lead forms</H2>
             <P>
               When you fill out a lead form in one of our ads, the platform (Meta for Facebook and Instagram, or Google)
-              sends us the answers you submit. We use them only to contact you about the service or offer in the ad and
-              to schedule and provide that service. We don&rsquo;t sell them or share them with other businesses for
-              their own marketing. The platform&rsquo;s own use of your information is covered by the{' '}
+              sends us the answers you submit. We use them to contact you about the service or offer in the ad, to
+              schedule and provide service, and to tell you about our other services and offers. The platform&rsquo;s
+              own use of your information is covered by the{' '}
               <A href="https://www.facebook.com/privacy/policy">Meta Privacy Policy</A> and the{' '}
               <A href="https://policies.google.com/privacy">Google Privacy Policy</A>.
             </P>
@@ -167,7 +167,7 @@ export default function PrivacyPolicyPage() {
               <li>To answer your questions and give you estimates.</li>
               <li>To schedule and perform plumbing work, and to send appointment confirmations, reminders, and invoices.</li>
               <li>To follow up on estimates and completed work, and to ask for reviews.</li>
-              <li>To send you occasional offers, if you agree to get them. You can opt out at any time.</li>
+              <li>To tell you about our services, specials, and offers. You can opt out at any time.</li>
               <li>To measure and improve our ads and our website.</li>
               <li>To review job applications.</li>
               <li>To keep business records, follow the law, and prevent fraud.</li>
@@ -179,19 +179,17 @@ export default function PrivacyPolicyPage() {
               frequency varies. Message and data rates may apply. Reply STOP to stop getting texts, or HELP for help.
             </P>
             <P>
-              We do not sell or share your mobile number or your consent to receive texts with third parties or
-              affiliates for their marketing. We share them only with the service providers that send our text
-              messages.
+              We don&rsquo;t share your mobile number or your consent to receive texts with other companies for their
+              own marketing.
             </P>
 
             <H2>How we share information</H2>
-            <P>We do not sell your personal information. We share it only:</P>
+            <P>We may share your information:</P>
             <UL>
               <li>
                 <strong>With service providers that help us run our business</strong>, such as ServiceTitan (scheduling,
                 customer records, calls, and texts), Vercel (website hosting), Resend (delivers website form
-                submissions to us by email), and our email provider. They may use your information only to provide
-                services to us.
+                submissions to us by email), and our email provider.
               </li>
               <li>
                 <strong>With advertising and analytics partners</strong> (Google, Meta, and OpenAI), through the

@@ -7,7 +7,9 @@ Write your comments on the 💬 line under any decision; Claude reads them befor
 - ✅ Added a Privacy Policy page at www.miraclemanplumbing.net/privacy, linked in the footer of every page, for Meta instant forms and Google Ads
 - ⚠️ The policy says calls may be recorded; take that out if the company doesn't record calls
   - 💬 
-- ⚠️ The policy promises the company doesn't sell personal info and never shares mobile numbers or text consent for marketing (the line texting providers require); confirm that's true
+- 🔹 Loosened the policy's promises as you asked: dropped "we don't sell your info" and the "only" limits, and lead form answers can now be used for other offers too
+  - 💬 
+- 🔹 Kept one short line saying mobile numbers and text consent aren't shared with other companies for their marketing, since texting providers require it
   - 💬 
 - 🔹 Used "Miracle Man Plumbing Inc." at 3501 N Dale Dr as the company name and address (from the footer and Google listing)
   - 💬 
