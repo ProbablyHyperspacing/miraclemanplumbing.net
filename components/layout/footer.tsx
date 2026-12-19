@@ -103,7 +103,13 @@ export function Footer() {
         <div className="border-t border-[#EDB23A]/30 mt-8 lg:mt-12 pt-6 lg:pt-8">
           <div className="flex flex-col items-center space-y-2 lg:flex-row lg:justify-between lg:space-y-0">
             <div className="text-gray-200 text-xs lg:text-sm text-center">
-              <p>&copy; 2024 Miracle Man Plumbing. All rights reserved.</p>
+              <p>
+                &copy; 2024 Miracle Man Plumbing. All rights reserved.
+                <span className="mx-2">•</span>
+                <Link href="/privacy" className="underline underline-offset-2 hover:text-[#EDB23A] transition-colors">
+                  Privacy Policy
+                </Link>
+              </p>
             </div>
             <div className="flex flex-col lg:flex-row items-center lg:space-x-6 text-xs lg:text-sm text-gray-200 text-center">
               <span>Licensed • Bonded • Insured</span>

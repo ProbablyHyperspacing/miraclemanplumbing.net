@@ -3,6 +3,17 @@
 Newest first. ✅ done · 🔹 decision · ⚠️ decision that needs your OK
 Write your comments on the 💬 line under any decision; Claude reads them before each task.
 
+## 2026-12-19
+- ✅ Added a Privacy Policy page at www.miraclemanplumbing.net/privacy, linked in the footer of every page, for Meta instant forms and Google Ads
+- ⚠️ The policy says calls may be recorded; take that out if the company doesn't record calls
+  - 💬 
+- ⚠️ The policy promises the company doesn't sell personal info and never shares mobile numbers or text consent for marketing (the line texting providers require); confirm that's true
+  - 💬 
+- 🔹 Used "Miracle Man Plumbing Inc." at 3501 N Dale Dr as the company name and address (from the footer and Google listing)
+  - 💬 
+- 🔹 Also covered Google ad lead forms and Google and Meta retargeting, so the policy fits if they get used later
+  - 💬 
+
 ## 2026-11-16
 - ✅ Checked tracking on the live ChatGPT campaign "miracle" (looked only, changed nothing): it counts the Lead conversion, all 4 ads land on the .net home page where the pixel is live, and ChatGPT's click ID survives the landing
 - 🔹 Ads Manager's "no recent conversion events" warning just means no leads in the last day (7 clicks so far); not a setup problem
