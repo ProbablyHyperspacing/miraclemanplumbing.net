@@ -3,6 +3,14 @@
 Newest first. ✅ done · 🔹 decision · ⚠️ decision that needs your OK
 Write your comments on the 💬 line under any decision; Claude reads them before each task.
 
+## 2026-12-28
+- ✅ Added a Terms and Conditions page at /terms with the text-message terms Twilio wants (what you text, how people sign up, rates, STOP and HELP), linked in the footer
+- ✅ Changed the privacy policy's texting part to Twilio's standard wording: no mobile info shared for marketing, and texting opt-in data left out of all other sharing
+- 🔹 Both pages say people sign up for texts on the Facebook, Instagram, and Google ad forms, since that's where they'll consent; no text checkbox on the site
+  - 💬 
+- ⚠️ The terms say texts cover requests, estimates, appointments, service, and occasional offers, so register the Twilio campaign as Mixed (or tell me to drop offers)
+  - 💬 
+
 ## 2026-12-19
 - ✅ Added a Privacy Policy page at www.miraclemanplumbing.net/privacy, linked in the footer of every page, for Meta instant forms and Google Ads
 - ⚠️ The policy says calls may be recorded; take that out if the company doesn't record calls

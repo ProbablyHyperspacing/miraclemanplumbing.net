@@ -109,6 +109,10 @@ export function Footer() {
                 <Link href="/privacy" className="underline underline-offset-2 hover:text-[#EDB23A] transition-colors">
                   Privacy Policy
                 </Link>
+                <span className="mx-2">•</span>
+                <Link href="/terms" className="underline underline-offset-2 hover:text-[#EDB23A] transition-colors">
+                  Terms
+                </Link>
               </p>
             </div>
             <div className="flex flex-col lg:flex-row items-center lg:space-x-6 text-xs lg:text-sm text-gray-200 text-center">
