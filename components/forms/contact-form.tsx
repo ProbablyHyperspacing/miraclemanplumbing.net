@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
@@ -17,6 +18,8 @@ const contactFormSchema = z.object({
   phone: z.string().min(10, 'Phone number is required'),
   service: z.string().min(1, 'Service type is required'),
   message: z.string().min(10, 'Message must be at least 10 characters'),
+  // Optional SMS consent for A2P 10DLC texting. Must stay optional and unchecked by default.
+  smsConsent: z.boolean().optional(),
 })
 
 type ContactFormData = z.infer<typeof contactFormSchema>
@@ -39,6 +42,7 @@ export function ContactForm() {
       phone: '',
       service: '',
       message: '',
+      smsConsent: false,
     },
   })
 
@@ -140,6 +144,25 @@ export function ContactForm() {
         </div>
       </div>
       
+      <div>
+        <label className="flex items-start gap-3 cursor-pointer">
+          <input
+            type="checkbox"
+            {...register('smsConsent')}
+            className="accent-[#EDB23A] w-5 h-5 mt-0.5 shrink-0"
+          />
+          <span className="text-sm text-gray-700">
+            Yes, text me about my request, appointments, and offers from Miracle Man Plumbing. (Optional)
+          </span>
+        </label>
+        <p className="text-xs text-gray-500 mt-2 ml-8">
+          Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is
+          not required to purchase. See our{' '}
+          <Link href="/terms" target="_blank" className="underline">Terms</Link> and{' '}
+          <Link href="/privacy" target="_blank" className="underline">Privacy Policy</Link>.
+        </p>
+      </div>
+
       <div>
         <Label htmlFor="message" className="text-[#0B2545] font-medium">Message *</Label>
         <Textarea

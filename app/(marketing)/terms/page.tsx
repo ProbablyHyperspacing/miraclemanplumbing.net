@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function TermsPage() {
   return (
     // Change the effective date whenever these terms change.
-    <LegalPage title="TERMS AND CONDITIONS" effectiveDate="December 28, 2026">
+    <LegalPage title="TERMS AND CONDITIONS" effectiveDate="December 30, 2026">
       <P>
         These terms cover text messages from Miracle Man Plumbing Inc. (&ldquo;Miracle Man Plumbing,&rdquo;
         &ldquo;we,&rdquo; &ldquo;us&rdquo;) and your use of www.miraclemanplumbing.net.
@@ -27,8 +27,8 @@ export default function TermsPage() {
 
       <H3>How you sign up</H3>
       <P>
-        You sign up by entering your mobile number and checking the box to get text messages on one of our Facebook,
-        Instagram, or Google ad forms. Agreeing to get texts is not a condition of buying anything from us.
+        You sign up by entering your mobile number and checking the box to get text messages on the quote form on
+        our website or on one of our Facebook, Instagram, or Google ad forms. The box is optional. Agreeing to get texts is not a condition of buying anything from us.
       </P>
 
       <H3>How often, and what it costs</H3>

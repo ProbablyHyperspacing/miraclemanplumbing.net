@@ -17,6 +17,7 @@ const contactFormSchema = z.object({
   phone: z.string().min(10, 'Phone number is required'),
   service: z.string().min(1, 'Service type is required'),
   message: z.string().min(10, 'Message must be at least 10 characters'),
+  smsConsent: z.boolean().optional(),
 })
 
 export async function POST(request: Request) {
@@ -48,6 +49,7 @@ export async function POST(request: Request) {
         <p><strong>Email:</strong> ${validatedData.email}</p>
         <p><strong>Phone:</strong> ${validatedData.phone}</p>
         <p><strong>Service:</strong> ${validatedData.service}</p>
+        <p><strong>Agreed to text messages:</strong> ${validatedData.smsConsent ? 'Yes (checked the text-message box on the website form)' : 'No'}</p>
         <p><strong>Message:</strong></p>
         <p>${validatedData.message.replace(/\n/g, '<br>')}</p>
       `,

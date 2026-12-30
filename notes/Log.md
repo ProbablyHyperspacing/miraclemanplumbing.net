@@ -3,6 +3,12 @@
 Newest first. ✅ done · 🔹 decision · ⚠️ decision that needs your OK
 Write your comments on the 💬 line under any decision; Claude reads them before each task.
 
+## 2026-12-30
+- ✅ Added an optional, unchecked "text me" checkbox with the consent wording to the quote form (homepage, Contact, /fb); the form email now says whether they checked it, as your record of consent
+- ✅ Terms and privacy now list the website quote form as a second way to sign up for texts, next to the ad forms
+- 🔹 Put the checkbox under Phone and Service Type, with the rates, STOP/HELP, and Terms and Privacy links right under it (Twilio wants the wording next to the box)
+  - 💬 
+
 ## 2026-12-28
 - ✅ Added a Terms and Conditions page at /terms with the text-message terms Twilio wants (what you text, how people sign up, rates, STOP and HELP), linked in the footer
 - ✅ Changed the privacy policy's texting part to Twilio's standard wording: no mobile info shared for marketing, and texting opt-in data left out of all other sharing
