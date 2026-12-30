@@ -4,6 +4,8 @@ Newest first. ✅ done · 🔹 decision · ⚠️ decision that needs your OK
 Write your comments on the 💬 line under any decision; Claude reads them before each task.
 
 ## 2026-12-30
+- ✅ Split the quote form's text checkbox in two after Twilio's pre-check flagged the bundled consent: one box for request and appointment texts, one for offers and specials, both optional and unchecked, line underneath unchanged
+- ✅ Form emails show each box's answer separately; terms and privacy now explain the two kinds of texts and that offers need their own box
 - ✅ Added an optional, unchecked "text me" checkbox with the consent wording to the quote form (homepage, Contact, /fb); the form email now says whether they checked it, as your record of consent
 - ✅ Terms and privacy now list the website quote form as a second way to sign up for texts, next to the ad forms
 - 🔹 Put the checkbox under Phone and Service Type, with the rates, STOP/HELP, and Terms and Privacy links right under it (Twilio wants the wording next to the box)

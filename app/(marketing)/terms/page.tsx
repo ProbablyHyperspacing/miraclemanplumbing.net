@@ -1,6 +1,6 @@
 import { Metadata } from 'next'
 import { SITE_CONFIG } from '@/lib/constants'
-import { A, ContactBlock, H2, H3, LegalPage, P } from '@/components/legal-page'
+import { A, ContactBlock, H2, H3, LegalPage, P, UL } from '@/components/legal-page'
 
 export const metadata: Metadata = {
   title: 'Terms and Conditions | Miracle Man Plumbing - Prescott Valley, AZ',
@@ -20,15 +20,23 @@ export default function TermsPage() {
       <H2>Text message terms</H2>
 
       <H3>What we text</H3>
-      <P>
-        Miracle Man Plumbing sends text messages about your service request, estimates, appointment confirmations and
-        reminders, and service updates, plus occasional offers and specials.
-      </P>
+      <P>Miracle Man Plumbing sends two kinds of text messages, and you agree to each one separately:</P>
+      <UL>
+        <li>
+          <strong>Service texts</strong> about your service request, estimates, appointment confirmations and
+          reminders, and service updates.
+        </li>
+        <li>
+          <strong>Offer texts</strong> with occasional offers and specials. We send these only if you also check the
+          separate box for offers.
+        </li>
+      </UL>
 
       <H3>How you sign up</H3>
       <P>
-        You sign up by entering your mobile number and checking the box to get text messages on the quote form on
-        our website or on one of our Facebook, Instagram, or Google ad forms. The box is optional. Agreeing to get texts is not a condition of buying anything from us.
+        You sign up by entering your mobile number and checking the box for service texts, the box for offer texts, or
+        both, on the quote form on our website or on one of our Facebook, Instagram, or Google ad forms. Both boxes are
+        optional and start unchecked. Agreeing to get texts is not a condition of buying anything from us.
       </P>
 
       <H3>How often, and what it costs</H3>

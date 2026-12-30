@@ -25,7 +25,7 @@ export default function PrivacyPolicyPage() {
       <UL>
         <li>
           <strong>Quote form:</strong> your name, email address, phone number, the service you need, your message,
-          and whether you agree to get text messages from us.
+          and whether you agree to get service texts and offer texts from us.
         </li>
         <li>
           <strong>Online booking:</strong> your name, phone number, email address, service address, details about the
@@ -119,9 +119,10 @@ export default function PrivacyPolicyPage() {
 
       <H2>Text messages</H2>
       <P>
-        If you agree to get texts from us, for example by checking the text-message box on the quote form on our
-        website or on one of our Facebook, Instagram, or Google ad forms, we may text you about your request, estimates, appointments, and service, plus
-        occasional offers. Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any
+        If you agree to get texts from us, for example by checking a text-message box on the quote form on our website
+        or on one of our Facebook, Instagram, or Google ad forms, we may text you about your request, estimates,
+        appointments, and service. We text you offers and specials only if you also check the separate box for offers.
+        Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any
         time, or HELP for help. Agreeing to get texts is not a condition of buying anything. See our{' '}
         <A href="/terms">Terms and Conditions</A> for the full text-message terms.
       </P>

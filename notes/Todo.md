@@ -2,8 +2,9 @@
 
 ## Next
 - You: after the push, use www.miraclemanplumbing.net/privacy and /terms in the Twilio 10DLC campaign, and list the website quote form and the ad forms as the opt-in methods
-- You: only text people whose form email says "Agreed to text messages: Yes" (or who opted in on an ad form)
-- You: add an optional, unchecked "text me" checkbox with the consent wording to the Meta instant form (and the Google form if it allows one)
+- You: only text people who said yes: service texts if "Agreed to service texts" is Yes, offers only if "Agreed to offer texts" is Yes
+- You: update the sign-up text in Twilio to match the two boxes and click Recheck Campaign
+- You: when building the Meta instant form, use the same two optional, unchecked boxes (service texts, offers) and wording as the site
 - You: after the push, put www.miraclemanplumbing.net/privacy in the Meta instant form and in Google Ads
 - You: if you own miraclemanplumbing.com, point it at Vercel so it redirects to the .net site
 - You: delete or finish the old ChatGPT draft "Miracle Man Plumbing campaign" (the live one is "miracle"; the draft is set to all of the US)
